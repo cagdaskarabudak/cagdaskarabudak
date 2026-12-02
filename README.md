@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 ## 📫 How to reach me:
-- 📩 info@alpagu.net
+- 📩 info@alpagudevelopment.com
 - 📩 alpagudeveloper@gmail.com
 - 📞 WhatsApp/+90 540 076 49 01
 - 📍 Instagram/alpagudeveloper
