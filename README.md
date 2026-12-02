@@ -4,11 +4,11 @@
 - 📩 info@alpagudevelopment.com
 - 📩 alpagudeveloper@gmail.com
 - 📞 WhatsApp/+90 540 076 49 01
-- 📍 Instagram/alpagudeveloper
+- 📍 Instagram/alpagudevelopment
 - 📍 Instagram/cagdaskb
 - 📍 LinkedIn/cagdaskarabudak
-- 📍 alpagu.net
-- 📍 cagdaskarabudak.com
+- 📍 alpagudevelopment.com
+- 📍 alpagu.dev
 - 📍 Istanbul/Turkey
 
 <!--
